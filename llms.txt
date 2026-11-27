@@ -1,0 +1,40 @@
+# FreeGIF ✳️
+
+> 浏览器本地 GIF 制作：弹跳、漂浮、摇摆、呼吸、双图切换与动态标题。不登录、不上传原图。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/FreeGIF
+- 在线地址：https://aipmandy.github.io/FreeGIF/
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-15
+
+## 这是什么
+
+免费 · 开源 · 手机即用 · 本地处理 · 无强制水印 · MIT
+浏览器本地制作 GIF：弹跳、漂浮、摇摆、呼吸、双图切换、打字标题。不登录，不上传原图。
+
+## 主要页面
+
+- [FreeGIF · 免费开源动图工厂](https://aipmandy.github.io/FreeGIF/)
+
+## 内容目录
+
+- 快速开始
+- 这是做什么的？
+
+## 关键事实
+
+- 名称：FreeGIF ✳️
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-15
+- 仓库：https://github.com/AIPMAndy/FreeGIF
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/FreeGIF/llms.txt)

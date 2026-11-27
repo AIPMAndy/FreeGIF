@@ -16,6 +16,29 @@ AI酋长Andy · 流量 AI 联合创始人、星觉 AI 创始人 · 星觉科技 
 
 ![FreeGIF 封面](assets/social-preview.png)
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**浏览器本地 GIF 制作：弹跳、漂浮、摇摆、呼吸、双图切换与动态标题。不登录、不上传原图。**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/FreeGIF/) · [GitHub 仓库](https://github.com/AIPMAndy/FreeGIF)
+- 联系：微信 `AIPMAndy`（备注「FreeGIF」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**FreeGIF ✳️：浏览器本地 GIF 制作：弹跳、漂浮、摇摆、呼吸、双图切换与动态标题。不登录、不上传原图。
+
+**包含什么？**主要模块：快速开始、这是做什么的？。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/FreeGIF/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
+
 ## 快速开始
 
 **在线：** 打开 [https://aipmandy.github.io/FreeGIF/](https://aipmandy.github.io/FreeGIF/)。2026-11-15 该地址返回 HTTP 200，因为用户站点 [AIPMAndy.github.io](https://github.com/AIPMAndy/AIPMAndy.github.io) 托管了 FreeGIF 目录。本仓库的 GitHub Pages 是关闭的（`has_pages` 为 false）。上面的链接已经可以打开，不必先启用本仓库的 Pages。
