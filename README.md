@@ -23,7 +23,7 @@ AI酋长Andy · 流量 AI 联合创始人、星觉 AI 创始人 · 星觉科技 
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/FreeGIF/) · [GitHub 仓库](https://github.com/AIPMAndy/FreeGIF)
-- 联系：微信 `AIPMAndy`（备注「FreeGIF」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 联系：微信 `AIPMAndy`（备注「FreeGIF」）· [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [AI+IP 与咨询服务](https://metaver.vip/services) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
 - 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
 
@@ -98,4 +98,8 @@ Skill 说明见 [skills/freegif/SKILL.md](skills/freegif/SKILL.md)。生成后�
 
 ---
 
-由 **AI酋长Andy**（流量 AI 联合创始人、星觉 AI 创始人）发起，星觉科技，北京。微信号 AIPMAndy。个人网站：[metaver.vip](https://metaver.vip/) · [GitHub](https://github.com/AIPMAndy)
+由 **AI酋长Andy**（流量 AI 联合创始人、星觉 AI 创始人）发起，星觉科技，北京。微信号 AIPMAndy。个人网站：[metaver.vip](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [服务入口](https://metaver.vip/services) · [GitHub](https://github.com/AIPMAndy)
+
+## 贡献与发布
+
+欢迎提交 issue 或 PR；先运行 `node tests/test-site.mjs`。独立仓库和门户 `FreeGIF/index.html` 各自保留原功能，公开站点从门户目录发布，页面修改必须同步核对两份源码。浏览器门禁检查品牌、剪贴板、三视口、GIF 下载和截图；本地 Python 测试需安装 Playwright 与 Chromium。页面候选通过不等于公网部署。
