@@ -1,23 +1,21 @@
-name: Deploy FreeGIF to GitHub Pages
+name: Validate FreeGIF standalone source
 on:
   push:
     branches: [main]
+  pull_request:
+    paths:
+      - index.html
+      - tests/test-site.mjs
+      - .github/workflows/pages.yml
   workflow_dispatch:
 
+# The public site is published only by AIPMAndy/AIPMAndy.github.io.
+# This source repository does not configure or deploy GitHub Pages.
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: github-pages
-  cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  validate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -29,12 +27,4 @@ jobs:
           mkdir -p public
           cp index.html public/
           touch public/.nojekyll
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+          cmp index.html public/index.html
